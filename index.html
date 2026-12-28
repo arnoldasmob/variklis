@@ -704,11 +704,12 @@ const BLOK=[
  ["10","12-07 → 12-13","specifika","3 × 2 @ 90 %","2 × 50","Pilna simuliacija","warn"],
  ["11","12-14 → 12-20","specifika","4 × 3 @ 82 %","2 × 45","",""],
  ["12","12-21 → 12-27","specifika","deload 65 %","2 × 30","Kalėdos",""],
- ["13","12-28 → 01-03","aštrinimas","3 × 2 @ 90 %","2 × 45","Testas A pakartotinai","warn"],
- ["14","01-04 → 01-10","aštrinimas","2 × 2 @ 92 %","2 × 40","MetCon X laikui","warn"],
- ["15","01-11 → 01-17","aštrinimas","3 × 3 @ 85 %","2 × 35","Generalinė simuliacija","warn"],
- ["16","01-18 → 01-22","taper","2 × 2 @ 80 %","1 × 20","apimtis −50 %","ok"],
- ["—","01-23/24","STARTAS","","","ATHX LONDON","ok"]
+ ["13","12-28 → 01-03","bazė","4 × 5 @ 75 %","2 × 45","Haiku klasės · HYROX","warn"],
+ ["14","01-04 → 01-10","bazė","5 × 3 @ 80 %","3 × 45","bėgimo kilometrai į 28",""],
+ ["15","01-11 → 01-17","bazė","5 × 3 @ 82 %","3 × 50","",""],
+ ["16","01-18 → 01-24","bazė","deload 65 %","2 × 40","lengvesnė",""],
+ ["—","01-23/24","praleidžiama","","","ATHX London: nevažiuojam","warn"],
+ ["?","nuo 01-25","laukia","","","varžybos nepasirinktos",""]
 ];
 const TIPAI={strength_training:["Jėga","var(--c1)"],indoor_cardio:["Salė / metcon","var(--c2)"],
  running:["Bėgimas","var(--c2)"],track_running:["Bėgimas","var(--c2)"],treadmill_running:["Bėgimas","var(--c2)"],
@@ -801,27 +802,21 @@ function hm(sec){if(sec==null)return"—";return Math.floor(sec/3600)+":"+String
 function esc(x){return String(x).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/"/g,"&quot;");}
 
 function boot(){
-/* ---------- atgalinis skaičiavimas ---------- */
-const FAZES=[["2026-10-04","Grįžimas po ligos","be maksimumų"],
- ["2026-11-15","A fazė · bazė","apimtis atgal į normą, bėgimo bazė, jėga"],
- ["2026-12-27","B fazė · specifika","ATHX rungtys, MetCon X, strict press"],
- ["2027-01-17","C fazė · aštrinimas","varžybinės simuliacijos"],
- ["2027-01-22","Taper","apimtis perpus, technika"],
- ["2027-01-24","Varžybos","Excel London"]];
+/* ---------- kryptys (varžybos nepasirinktos) ----------
+   2026-12-28: atšauktas tik ATHX London startas, ne ATHX kryptis. Kol varžybos
+   nepasirinktos, atgalinio skaičiavimo nėra ir blokai rašomi be datos. */
+const KRYPTYS=[["ATHX","protokolas galioja"],["CrossFit","jėga plius metconai"],
+ ["HYROX","šios savaitės akcentas"],["Dviratis","dar nepradėta"]];
 (function(){
   const el=$("cd"); if(!el)return;
-  const start=new Date("2027-01-23T09:00:00");
-  const now=new Date(DATA.atnaujinta+"T09:00:00");
-  const d=Math.round((start-now)/864e5);
-  const sav=Math.floor(d/7), lik=d%7;
-  let faze=FAZES[FAZES.length-1];
-  for(const f of FAZES){ if(DATA.atnaujinta<=f[0]){faze=f;break;} }
-  el.innerHTML='<div><span class="lab">Iki starto</span><div class="big">'+d+'</div>'+
-    '<span class="sub">'+sav+' sav. '+lik+' d.</span></div>'+
-    '<div><div class="nm">ATHX London</div>'+
-    '<div class="sub">2027-01-23/24 · Excel London · <b>PRO</b>, mišri pora</div></div>'+
-    '<div class="ph"><span class="lab">Dabartinė fazė</span><div class="nm" style="font-size:16px">'+
-    faze[1]+'</div><div class="sub">'+faze[2]+'</div></div>';
+  el.innerHTML='<div><span class="lab">Varžybos</span>'+
+    '<div class="nm" style="font-size:19px;margin-top:2px">Nepasirinktos</div>'+
+    '<span class="sub">atgalinio skaičiavimo nėra</span></div>'+
+    '<div><div class="nm">Keturios kryptys</div><div class="sub">'+
+    KRYPTYS.map(k=>'<b>'+k[0]+'</b> · '+k[1]).join('<br>')+'</div></div>'+
+    '<div class="ph"><span class="lab">Dabartinis blokas</span>'+
+    '<div class="nm" style="font-size:16px">Bendra hibridinė bazė</div>'+
+    '<div class="sub">ištvermė plius jėga · silpniausia grandis yra bėgimo kilometrai</div></div>';
 })();
 
 /* ---------- dienos šaukinys ---------- */
@@ -1500,7 +1495,7 @@ function gate(msg){
 </script>
 
 <script>
-(function(){var e=document.createElement('div');e.id='build';e.style.cssText='text-align:center;padding:14px 0 26px;font:11px/1.4 system-ui,sans-serif;color:#77827C;letter-spacing:.04em';e.textContent='laida 2026-12-28 13:31';document.body.appendChild(e);})();
+(function(){var e=document.createElement('div');e.id='build';e.style.cssText='text-align:center;padding:14px 0 26px;font:11px/1.4 system-ui,sans-serif;color:#77827C;letter-spacing:.04em';e.textContent='laida 2026-12-28 13:37';document.body.appendChild(e);})();
 </script>
 </body>
 </html>
