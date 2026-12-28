@@ -610,61 +610,65 @@ const PLAN=[
         {t:"<b>arnoldas.space/sport/zurnalas.html</b> · kiekviena atsiųsta treniruotė guli ten su laikrodžio skaičiais ir žyma, iš kur imtas pulsas",p:1}]}],
    n:"Pirma sesija žurnale. Lentos nuotrauka pridėta, blokai suporuoti su ratais. Kitą kartą su diržu skaičiai bus palyginami."},
 
-  {d:"An",dt:"12-29",wd:"Antradienis",k:"core",t:"Haiku klasė · ką duos, tą darom",tg:"Haiku",
-   s:"grupinė · trukmė pagal klasę",
-   b:[{h:"Klasė",i:[
-        {t:"Darai tai, ką duoda treneris. <b>Nieko iš savęs nepridedu</b>: grupinė klasė jau yra pilnas krūvis",p:1},
-        {t:"⚠ <b>Užsidėk krūtinės diržą.</b> Vakar jo nebuvo, tad vakarykštės sesijos su šia palyginti negalėsiu. Nuo antros sesijos su diržu statistika pradeda veikti",p:1},
-        {t:"Po klasės atsiųsk lentą arba parašyk, ką darėt. Skaičius pasiimu iš laikrodžio pats",p:1}]},
-      {h:"Jei klasės šiandien nėra",i:[
-        {t:"<b>[[Easy Run|lengvas bėgimas]] 40 min</b>, pulsas 125 iki 135. Lauke",log:"bėgimas",unit:"min",plan:"40 min · Z2",field:"min"}]}],
-   n:"Bėgimo kilometrai yra silpniausia grandis visose keturiose kryptyse, tad kiekviena diena be klasės virsta bėgimu."},
+  {d:"An",dt:"12-29",wd:"Antradienis",k:"extra",t:"Tavo treniruotė",tg:"Laukia",
+   s:"programos nėra · įrašau, ką atsiųsi",
+   b:[{h:"Šią savaitę treniruoji pats",i:[
+        {t:"<b>Nieko neskiriu.</b> Darai, ką nori, o po treniruotės atsiunti, ką padarei",p:1},
+        {t:"Skaičius pasiimu iš laikrodžio pats: trukmė, pulsas, krūvis, ratai. Įrašau į <b>žurnalą</b>",p:1},
+        {t:"⚠ <b>Užsidėk krūtinės diržą</b>, jei turi. Be jo pulsas tinka tendencijai, bet sesijų tarpusavyje palyginti negalima",p:1}]},
+      {h:"Ką stebiu be tavęs",i:[
+        {t:"Miegas, HRV, pulsas ramybėje, krūvis ir ACWR. Jei kas nors iškris iš ruožo, pasakysiu <b>tą pačią dieną</b>",p:1}]}],
+   n:"Pirma savaitė be programos. Mano darbas: fiksuoti ir stebėti."},
 
-  {d:"Tr",dt:"12-30",wd:"Trečiadienis",k:"core",t:"Bėgimas · 4 × 1 km",tg:"Bėgimas",
-   s:"apie 50 min su įsibėgėjimu",
-   b:[{h:"Pagrindinis darbas",i:[
-        {t:"<b>[[Warm-up|įšilimas]] 10 min</b> lengvai",p:1},
-        {t:"<b>4 × 1 km</b>, poilsis 2 min einant. Tempas toks, kad visi keturi būtų vienodi",log:"1 km laikas",unit:"min:s",sets:4,plan:"4 × 1 km · poilsis 2 min",field:"laikas"},
-        {t:"<b>[[Cool-down|atvėsimas]] 10 min</b>",p:1}]},
-      {h:"Ką šitas matuoja",i:[
-        {t:"<b>Kiek sulėtėja ketvirtas kilometras prieš pirmą.</b> Tai vienintelis skaičius, kuris pasako, ar ištvermės bazė auga, ir jis vienodai galioja ATHX, HYROX ir CrossFit kryptims",p:1},
-        {t:"⚠ <b>Karštis ir drėgmė pakels pulsą 5 iki 10 dūžių</b> prie to paties tempo. Rink pagal pojūtį, ne pagal gruodžio Lietuvos skaičius",p:1}]}],
-   n:"Jei šią dieną yra Haiku klasė, bėgimas keliasi į ketvirtadienį. Klasė visada pirma."},
+  {d:"Tr",dt:"12-30",wd:"Trečiadienis",k:"extra",t:"Tavo treniruotė",tg:"Laukia",
+   s:"programos nėra · įrašau, ką atsiųsi",
+   b:[{h:"Šią savaitę treniruoji pats",i:[
+        {t:"<b>Nieko neskiriu.</b> Darai, ką nori, o po treniruotės atsiunti, ką padarei",p:1},
+        {t:"Skaičius pasiimu iš laikrodžio pats: trukmė, pulsas, krūvis, ratai. Įrašau į <b>žurnalą</b>",p:1},
+        {t:"⚠ <b>Užsidėk krūtinės diržą</b>, jei turi. Be jo pulsas tinka tendencijai, bet sesijų tarpusavyje palyginti negalima",p:1}]},
+      {h:"Ką stebiu be tavęs",i:[
+        {t:"Miegas, HRV, pulsas ramybėje, krūvis ir ACWR. Jei kas nors iškris iš ruožo, pasakysiu <b>tą pačią dieną</b>",p:1}]}],
+   n:"Jei diena be treniruotės, žymiu poilsiu, ne praleista."},
 
-  {d:"Kt",dt:"12-31",wd:"Ketvirtadienis",k:"core",t:"Haiku klasė arba jėga",tg:"Jėga",
-   s:"pagal tai, kas vyksta",
-   b:[{h:"Jei klasės nėra: jėga",i:[
-        {t:"<b>[[Back Squat|pritūpimai su štanga]]</b> 4 × 5, apie 100 kg",log:"back squat",unit:"kg",sets:4,plan:"4 × 5 · ~100 kg",field:"svoris"},
-        {t:"<b>[[Split Jerk|išstūmimas į žirkles]]</b> 5 × 2, apie 85 kg",log:"split jerk",unit:"kg",sets:5,plan:"5 × 2 · ~85 kg",field:"svoris"},
-        {t:"<b>[[Farmers Carry|nešimas rankose]]</b> 4 × 60 m, kuo sunkiau",log:"farmers",unit:"kg",sets:4,plan:"4 × 60 m",field:"svoris"}]},
-      {h:"Kodėl jėga lieka plane",i:[
-        {t:"<b>ATHX ir CrossFit kryptyse štangos suma yra balas.</b> Varžybos nepasirinktos, tad jėgos iš bazės neišimu. Trijų kėlimų suma dabar 440 kg, 2024 lygis buvo 438",p:1}]}],
-   n:"Metų paskutinė darbo diena. Jei Haiku dirba, eini į klasę ir jėga nukrenta."},
+  {d:"Kt",dt:"12-31",wd:"Ketvirtadienis",k:"extra",t:"Tavo treniruotė",tg:"Laukia",
+   s:"programos nėra · įrašau, ką atsiųsi",
+   b:[{h:"Šią savaitę treniruoji pats",i:[
+        {t:"<b>Nieko neskiriu.</b> Darai, ką nori, o po treniruotės atsiunti, ką padarei",p:1},
+        {t:"Skaičius pasiimu iš laikrodžio pats: trukmė, pulsas, krūvis, ratai. Įrašau į <b>žurnalą</b>",p:1},
+        {t:"⚠ <b>Užsidėk krūtinės diržą</b>, jei turi. Be jo pulsas tinka tendencijai, bet sesijų tarpusavyje palyginti negalima",p:1}]},
+      {h:"Ką stebiu be tavęs",i:[
+        {t:"Miegas, HRV, pulsas ramybėje, krūvis ir ACWR. Jei kas nors iškris iš ruožo, pasakysiu <b>tą pačią dieną</b>",p:1}]}],
+   n:"Metų paskutinė darbo diena."},
 
-  {d:"Pn",dt:"01-01",wd:"Penktadienis",k:"recovery",t:"Naujieji · poilsis",tg:"Recovery",
-   s:"be plano",
-   b:[{h:"Jei norisi pajudėti",i:[
-        {t:"<b>Pasivaikščiojimas arba plaukimas</b>, be laikrodžio ir be tempo",p:1},
-        {t:"<b>[[Mobility|tempimai]] 20 min</b> per YOGA profilį, pervadinsiu pats",p:1}]}],
-   n:"Poilsio diena įrašoma į žurnalą kaip poilsis, ne kaip praleista."},
+  {d:"Pn",dt:"01-01",wd:"Penktadienis",k:"extra",t:"Tavo treniruotė",tg:"Laukia",
+   s:"programos nėra · įrašau, ką atsiųsi",
+   b:[{h:"Šią savaitę treniruoji pats",i:[
+        {t:"<b>Nieko neskiriu.</b> Darai, ką nori, o po treniruotės atsiunti, ką padarei",p:1},
+        {t:"Skaičius pasiimu iš laikrodžio pats: trukmė, pulsas, krūvis, ratai. Įrašau į <b>žurnalą</b>",p:1},
+        {t:"⚠ <b>Užsidėk krūtinės diržą</b>, jei turi. Be jo pulsas tinka tendencijai, bet sesijų tarpusavyje palyginti negalima",p:1}]},
+      {h:"Ką stebiu be tavęs",i:[
+        {t:"Miegas, HRV, pulsas ramybėje, krūvis ir ACWR. Jei kas nors iškris iš ruožo, pasakysiu <b>tą pačią dieną</b>",p:1}]}],
+   n:"Naujieji. Jei ilsiesi, taip ir įrašau."},
 
-  {d:"Št",dt:"01-02",wd:"Šeštadienis",k:"core",t:"Ilgas lengvas bėgimas",tg:"Bazė",
-   s:"60 iki 75 min",
-   b:[{h:"Vienintelis darbas",i:[
-        {t:"<b>[[Long Run|ilgas bėgimas]] 60 iki 75 min</b>, pulsas 125 iki 140, visą laiką pokalbio tempu",log:"ilgas bėgimas",unit:"min",plan:"60–75 min · Z2",field:"min"}]},
-      {h:"Kodėl ilgai ir lėtai",i:[
-        {t:"<b>Savaitės kilometrai yra pats svarbiausias tavo rodiklis dabar</b>, ir pigiausiai jie renkami vienoje ilgoje lėtoje sesijoje, ne keliose greitose",p:1},
-        {t:"⚠ <b>Jei pulsas kyla virš 145 nekeičiant tempo</b>, baigi anksčiau. Karštyje tai reiškia dehidrataciją, ne formos trūkumą",p:1}]}],
-   n:"Ši diena viena pati gali pridėti 10 iki 13 km prie savaitės sumos."},
+  {d:"Št",dt:"01-02",wd:"Šeštadienis",k:"extra",t:"Tavo treniruotė",tg:"Laukia",
+   s:"programos nėra · įrašau, ką atsiųsi",
+   b:[{h:"Šią savaitę treniruoji pats",i:[
+        {t:"<b>Nieko neskiriu.</b> Darai, ką nori, o po treniruotės atsiunti, ką padarei",p:1},
+        {t:"Skaičius pasiimu iš laikrodžio pats: trukmė, pulsas, krūvis, ratai. Įrašau į <b>žurnalą</b>",p:1},
+        {t:"⚠ <b>Užsidėk krūtinės diržą</b>, jei turi. Be jo pulsas tinka tendencijai, bet sesijų tarpusavyje palyginti negalima",p:1}]},
+      {h:"Ką stebiu be tavęs",i:[
+        {t:"Miegas, HRV, pulsas ramybėje, krūvis ir ACWR. Jei kas nors iškris iš ruožo, pasakysiu <b>tą pačią dieną</b>",p:1}]}],
+   n:""},
 
-  {d:"Sk",dt:"01-03",wd:"Sekmadienis",k:"extra",t:"Laisva · Haiku arba poilsis",tg:"Laisva",
-   s:"pagal savijautą",
-   b:[{h:"Du variantai",i:[
-        {t:"<b>Haiku klasė</b>, jei sekmadienį dirba ir jautiesi gerai",p:1},
-        {t:"<b>Poilsis</b>, jei savaitė išėjo sunki. Keturios kryptys be pasirinktų varžybų nereikalauja skubėti",p:1}]},
-      {h:"Savaitės suvestinė",i:[
-        {t:"Sekmadienio vakare surašau, kas iš tikrųjų padaryta, ir pamatuojame <b>savaitės kilometrus prieš 20,1 km rekordą</b>",p:1}]}],
-   n:"Pirma savaitė naujoje struktūroje. Jos tikslas ne rezultatas, o švarūs duomenys."}
+  {d:"Sk",dt:"01-03",wd:"Sekmadienis",k:"extra",t:"Tavo treniruotė",tg:"Laukia",
+   s:"programos nėra · įrašau, ką atsiųsi",
+   b:[{h:"Šią savaitę treniruoji pats",i:[
+        {t:"<b>Nieko neskiriu.</b> Darai, ką nori, o po treniruotės atsiunti, ką padarei",p:1},
+        {t:"Skaičius pasiimu iš laikrodžio pats: trukmė, pulsas, krūvis, ratai. Įrašau į <b>žurnalą</b>",p:1},
+        {t:"⚠ <b>Užsidėk krūtinės diržą</b>, jei turi. Be jo pulsas tinka tendencijai, bet sesijų tarpusavyje palyginti negalima",p:1}]},
+      {h:"Ką stebiu be tavęs",i:[
+        {t:"Miegas, HRV, pulsas ramybėje, krūvis ir ACWR. Jei kas nors iškris iš ruožo, pasakysiu <b>tą pačią dieną</b>",p:1}]}],
+   n:"Sekmadienio vakare surašau savaitės suvestinę iš to, kas realiai padaryta."}
 ];
 const VIETOS=["Klaipėda","Vilnius","Namai","Lauke","Kita"];
 const INVENTORIUS={
@@ -704,7 +708,7 @@ const BLOK=[
  ["10","12-07 → 12-13","specifika","3 × 2 @ 90 %","2 × 50","Pilna simuliacija","warn"],
  ["11","12-14 → 12-20","specifika","4 × 3 @ 82 %","2 × 45","",""],
  ["12","12-21 → 12-27","specifika","deload 65 %","2 × 30","Kalėdos",""],
- ["13","12-28 → 01-03","bazė","4 × 5 @ 75 %","2 × 45","Haiku klasės · HYROX","warn"],
+ ["13","12-28 → 01-03","savarankiškai","pagal savijautą","pagal savijautą","be programos · tik stebiu","q"],
  ["14","01-04 → 01-10","bazė","5 × 3 @ 80 %","3 × 45","bėgimo kilometrai į 28",""],
  ["15","01-11 → 01-17","bazė","5 × 3 @ 82 %","3 × 50","",""],
  ["16","01-18 → 01-24","bazė","deload 65 %","2 × 40","lengvesnė",""],
@@ -814,9 +818,9 @@ const KRYPTYS=[["ATHX","protokolas galioja"],["CrossFit","jėga plius metconai"]
     '<span class="sub">atgalinio skaičiavimo nėra</span></div>'+
     '<div><div class="nm">Keturios kryptys</div><div class="sub">'+
     KRYPTYS.map(k=>'<b>'+k[0]+'</b> · '+k[1]).join('<br>')+'</div></div>'+
-    '<div class="ph"><span class="lab">Dabartinis blokas</span>'+
-    '<div class="nm" style="font-size:16px">Bendra hibridinė bazė</div>'+
-    '<div class="sub">ištvermė plius jėga · silpniausia grandis yra bėgimo kilometrai</div></div>';
+    '<div class="ph"><span class="lab">Šios savaitės režimas</span>'+
+    '<div class="nm" style="font-size:16px">Be programos</div>'+
+    '<div class="sub">treniruoji pats · aš fiksuoju ir stebiu būseną</div></div>';
 })();
 
 /* ---------- dienos šaukinys ---------- */
@@ -1499,7 +1503,7 @@ function gate(msg){
 </script>
 
 <script>
-(function(){var e=document.createElement('div');e.id='build';e.style.cssText='text-align:center;padding:14px 0 26px;font:11px/1.4 system-ui,sans-serif;color:#77827C;letter-spacing:.04em';e.textContent='laida 2026-12-28 13:42';document.body.appendChild(e);})();
+(function(){var e=document.createElement('div');e.id='build';e.style.cssText='text-align:center;padding:14px 0 26px;font:11px/1.4 system-ui,sans-serif;color:#77827C;letter-spacing:.04em';e.textContent='laida 2026-12-28 14:00';document.body.appendChild(e);})();
 </script>
 </body>
 </html>
