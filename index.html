@@ -336,6 +336,11 @@ section{margin-top:30px}
 .pill.warn{background:color-mix(in srgb,var(--warn) 20%,transparent);color:var(--warn)}
 .pill.crit{background:color-mix(in srgb,var(--crit) 17%,transparent);color:var(--crit)}
 .pill.q{background:var(--track);color:var(--ink-3)}
+.wod{list-style:none;margin:8px 0 2px;padding:0}
+.wod li{padding:7px 0 7px 13px;border-left:2px solid var(--track);margin-bottom:2px}
+.wod li:hover{border-left-color:var(--c2)}
+.wv{display:block;font-size:15.5px;font-weight:600;line-height:1.35;color:var(--ink)}
+.wd2{display:block;font-size:12.5px;line-height:1.45;color:var(--ink-3);margin-top:2px}
 .upbar{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 .upbar label.btn{cursor:pointer}
 .upmsg{font-size:12px;color:var(--ink-3);margin:6px 0 0;min-height:1em}
@@ -610,6 +615,13 @@ const PLAN=[
         {t:"<b>Poilsis tarp blokų trumpėjo</b> (3:11 → 2:46 → 2:37), nors pulsas kilo. Šitas skaičius nuo jutiklio nepriklauso: tempą diktavo klasė, ne tavo atsistatymas",p:1},
         {t:"⚠ Pulso lubos 229 ir 203 yra jutiklio klaida, ne širdis. Per sienos kamuolius riešo jutiklis pagauna kadenciją. <b>Realios lubos apie 182</b>",p:1},
         {t:"<b>Krūvis 259 už vieną sesiją</b>, aerobinis poveikis 3,9, anaerobinis 3,3. Tai visos lapkričio dienos krūvis per 53 min",p:1}]},
+      {h:"Ką darei kiekviename bloke",i:[
+        {wod:[
+          ["Block 2 · 10:00","100 m bėgimas · 500 m [[Row|irklavimas]] · 15 m [[Burpee Broad Jump|burpė su šuoliu]] · 20 [[Wall Balls|sienos kamuoliai]]"],
+          ["Block 3 · 10:08","100 m bėgimas · 500 m [[Ski|skiergas]] · 60 m [[Waiter\u2019s Carry|nešimas virš galvos]] · 20 [[Wall Balls|sienos kamuoliai]]"],
+          ["Block 4 · 10:00","100 m bėgimas · 30 m [[Sandbag Lunges|išpuoliai su maišu]] · 12 [[KB Swings|svarsčio mostai]] · 20 [[Wall Balls|sienos kamuoliai]]"],
+          ["Block 1 · 10:00","100 m bėgimas · 15 m [[Sled Push|rogių stūmimas]] · 15 m [[Sled Drag|rogių traukimas]] · 20 [[Wall Balls|sienos kamuoliai]]"]]},
+        {t:"Pradėjai nuo Block 2 ir baigei Block 1. <b>20 sienos kamuolių kartojosi visuose keturiuose</b>, tai per sesiją 80",p:1}]},
       {h:"Visa sesija įrašyta į žurnalą",i:[
         {t:"<b>arnoldas.space/sport/zurnalas.html</b> · kiekviena atsiųsta treniruotė guli ten su laikrodžio skaičiais ir žyma, iš kur imtas pulsas",p:1}]}],
    n:"Pirma sesija žurnale. Lentos nuotrauka pridėta, blokai suporuoti su ratais. Kitą kartą su diržu skaičiai bus palyginami."},
@@ -619,13 +631,25 @@ const PLAN=[
    b:[{h:"Jėga, trys ratai",i:[
         {pre:"            trukmė  pulsas   po jo poilsis\nRatas 1       4:26     150        2:54\nRatas 2       4:36     157        2:54\nRatas 3       4:13     161        3:19"},
         {t:"<b>Trečias ratas buvo greičiausias ir aukščiausio pulso iš karto.</b> 4:13 prie 161, kai pirmas buvo 4:26 prie 150. Tai reiškia, kad tempą pridėjai sąmoningai, o ne kad pavargai",p:1},
-        {t:"Ratas: 30 m [[OH Alt Lunges|išpuoliai su svoriu virš galvos]] KB 16 kg · 12 [[H/R Push Up|atsispaudimai]] · 12 [[KB Deadlift|tiesimas]] 2 × 24 kg · 12 [[Plate G2OH|blynas nuo žemės virš galvos]] 25 kg · 20 [[Alt Lunges|išpuoliai]] · 30 m [[Broad Jump Squat|šuolis į tolį su pritūpimu]]",p:1},
+        {wod:[
+          ["30 m [[OH Alt Lunges|išpuoliai su svoriu virš galvos]]","KB 16 kg · po 15 m kiekviena ranka. Lentoje buvo DB press hold lunges"],
+          ["12 [[H/R Push Up|atsispaudimai ant rankenų]]",""],
+          ["12 [[KB Deadlift|tiesimas su svarsčiais]]","2 × 24 kg = 48 kg"],
+          ["12 [[Plate G2OH|blynas nuo žemės virš galvos]]","25 kg"],
+          ["20 [[Alt Lunges|pakaitiniai išpuoliai]]",""],
+          ["30 m [[Broad Jump Squat|šuolis į tolį su pritūpimu]]",""]]},
         {t:"<b>Tonažas:</b> tiesimas 3 × 12 × 48 kg yra 1 728 kg, blynas 3 × 12 × 25 kg yra 900 kg. Plius 90 m išpuolių su 16 kg virš galvos",p:1}]},
       {h:"Chipper, du ratai",i:[
         {pre:"            trukmė  pulsas   po jo poilsis\nRatas 1      11:13     161        3:00\nRatas 2      12:15     166         —"},
         {t:"⚠ <b>Ratai nepalyginami tiesiogiai.</b> Pirmame darei 45 m burpee broad jump, antrame 45 wall balls. Minutė skirtumo yra pratimo, ne nuovargio kaina",p:1},
         {t:"<b>Pulsas vis tiek kilo 161 → 166</b>, o poilsis prieš antrą ratą buvo 3:00. Tai antra diena iš eilės, kai pulsas kyla per vienodą darbą",p:1},
-        {t:"Ratas: 500 m [[Ski|skiergas]] · 500 m [[Row|irklavimas]] · 60 m [[Sandbag Lunges|išpuoliai su maišu]] 30 kg · 45 m burpee broad jump arba 45 [[Wall Balls|sienos kamuoliai]] 8 kg · 100 m [[Farmers Carry|nešimas]] 2 × 28 kg",p:1}]},
+        {wod:[
+          ["500 m [[Ski|skiergas]]",""],
+          ["500 m [[Row|irklavimas]]","pirmas irklavimo įrašas tavo Garmin istorijoje"],
+          ["60 m [[Sandbag Lunges|išpuoliai su maišu]]","30 kg"],
+          ["45 m [[Burpee Broad Jump|burpė su šuoliu į tolį]]","tik pirmame rate"],
+          ["45 [[Wall Balls|sienos kamuoliai]]","8 kg · tik antrame rate. HYROX standartas 6 kg"],
+          ["100 m [[Farmers Carry|nešimas rankose]]","2 × 28 kg = 56 kg"]]}]},
       {h:"Trys dalykai, kuriuos tai pakeitė",i:[
         {t:"<b>Wall balls: 45 iš eilės, ir dar 8 kg.</b> HYROX standartas yra 6 kg, tad tai sunkiau už varžybinį. Vakar šis rodiklis buvo 20, šiandien 45. Tikslas 100 nebėra tolimas",p:1},
         {t:"<b>Pirmas 500 m irklavimas istorijoje.</b> Iki šiandien Garmin neturėjo nė vieno irklavimo įrašo, tad viena iš keturių neišmatuotų HYROX stočių pajudėjo",p:1},
@@ -1137,6 +1161,17 @@ let WEEK=null;
       const noNr=/^\s*ap[sš]ilim/i.test(bl.h);
       bl.i.forEach(it=>{
         if(it.pre){h+='<pre>'+esc(it.pre)+'</pre>';return;}
+        /* ⚠ WOD'as rasomas eilutemis, ne viena ilga eilute su taskais
+           (Arnoldas, 2026-12-29). Kiekvienas judesys gauna savo eilute, o po ja
+           maziau tekstu eina svoriai arba paaiskinimas. */
+        if(it.wod){
+          h+='<ul class="wod">'+it.wod.map(r=>{
+            const v=Array.isArray(r)?r[0]:r.v, d=Array.isArray(r)?r[1]:r.d;
+            return '<li><span class="wv">'+EX(v)+'</span>'+
+                   (d?'<span class="wd2">'+EX(d)+'</span>':'')+'</li>';
+          }).join("")+'</ul>';
+          return;
+        }
         const isField=!!it.field;
         /* p:1 yra patarimas arba paaiskinimas, ne uzduotis: numerio negauna,
            nes numeriais Arnoldas nurodo, ka padare ir ko nespejo. */
@@ -1619,7 +1654,7 @@ function gate(msg){
 </script>
 
 <script>
-(function(){var e=document.createElement('div');e.id='build';e.style.cssText='text-align:center;padding:14px 0 26px;font:11px/1.4 system-ui,sans-serif;color:#77827C;letter-spacing:.04em';e.textContent='laida 2026-12-29 15:51';document.body.appendChild(e);})();
+(function(){var e=document.createElement('div');e.id='build';e.style.cssText='text-align:center;padding:14px 0 26px;font:11px/1.4 system-ui,sans-serif;color:#77827C;letter-spacing:.04em';e.textContent='laida 2026-12-29 16:01';document.body.appendChild(e);})();
 </script>
 </body>
 </html>
