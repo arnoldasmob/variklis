@@ -336,6 +336,10 @@ section{margin-top:30px}
 .pill.warn{background:color-mix(in srgb,var(--warn) 20%,transparent);color:var(--warn)}
 .pill.crit{background:color-mix(in srgb,var(--crit) 17%,transparent);color:var(--crit)}
 .pill.q{background:var(--track);color:var(--ink-3)}
+.upbar{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.upbar label.btn{cursor:pointer}
+.upmsg{font-size:12px;color:var(--ink-3);margin:6px 0 0;min-height:1em}
+.recon{background:#C2551B!important;color:#fff!important;border-color:#C2551B!important}
 .legend{display:flex;flex-wrap:wrap;gap:4px 14px;padding:8px 2px 2px}
 .lg{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;color:var(--ink-2)}
 .sw{width:11px;height:11px;border-radius:3px;flex:none}
@@ -571,7 +575,7 @@ footer{margin-top:44px;padding-top:16px;border-top:1px solid var(--edge);font-si
 <div class="tip" id="tip" role="status" aria-live="polite"></div>
 
 <script>
-window.DATA={"atnaujinta":"2026-12-28","dienos":[{"d":"2026-12-15","rhr":53,"hrv":37,"miegas":11160,"miego_balas":41,"stresas":46,"bb":5,"bb_max":26},{"d":"2026-12-16","rhr":52,"hrv":42,"miegas":19020,"miego_balas":61,"stresas":37,"bb":5,"bb_max":30},{"d":"2026-12-17","rhr":49,"hrv":52,"miegas":25080,"miego_balas":78,"stresas":29,"bb":13,"bb_max":64},{"d":"2026-12-18","rhr":49,"hrv":59,"miegas":17400,"miego_balas":60,"stresas":31,"bb":21,"bb_max":88},{"d":"2026-12-19","rhr":51,"hrv":49,"miegas":19860,"miego_balas":68,"stresas":32,"bb":12,"bb_max":66},{"d":"2026-12-20","rhr":47,"hrv":41,"miegas":12900,"miego_balas":43,"stresas":29,"bb":12,"bb_max":42},{"d":"2026-12-21","rhr":46,"hrv":60,"miegas":33180,"miego_balas":90,"stresas":31,"bb":15,"bb_max":98},{"d":"2026-12-22","rhr":47,"hrv":49,"miegas":22020,"miego_balas":72,"stresas":39,"bb":5,"bb_max":67},{"d":"2026-12-23","rhr":48,"hrv":50,"miegas":27180,"miego_balas":79,"stresas":37,"bb":5,"bb_max":60},{"d":"2026-12-24","rhr":48,"hrv":61,"miegas":28380,"miego_balas":81,"stresas":30,"bb":13,"bb_max":85},{"d":"2026-12-25","rhr":49,"hrv":54,"miegas":19500,"miego_balas":69,"stresas":31,"bb":11,"bb_max":73},{"d":"2026-12-26","rhr":48,"hrv":62,"miegas":21420,"miego_balas":71,"stresas":31,"bb":12,"bb_max":68},{"d":"2026-12-27","rhr":44,"hrv":65,"miegas":28440,"miego_balas":82,"stresas":28,"bb":16,"bb_max":98},{"d":"2026-12-28","rhr":46,"hrv":51,"miegas":25200,"miego_balas":75,"stresas":21,"bb":43,"bb_max":83}],"svoris":[{"d":"2026-11-19","kg":90.7,"rieb":25.1,"raum":35.6},{"d":"2026-11-18","kg":90.8,"rieb":25.1,"raum":35.6},{"d":"2026-11-17","kg":88.7,"rieb":24.7,"raum":35.1},{"d":"2026-11-16","kg":88.9,"rieb":24.8,"raum":35.1},{"d":"2026-11-12","kg":89.0,"rieb":25.2,"raum":35.1},{"d":"2026-11-09","kg":89.4,"rieb":25.0,"raum":35.3},{"d":"2026-10-30","kg":90.2,"rieb":24.9,"raum":35.5},{"d":"2026-10-27","kg":90.2,"rieb":24.9,"raum":35.4},{"d":"2026-10-23","kg":91.0,"rieb":25.6,"raum":35.6},{"d":"2026-10-22","kg":90.9,"rieb":25.2,"raum":35.6}],"vo2":48.2,"kruvis":{"zemas_aerobinis":777,"zemas_min":265,"zemas_max":666,"aukstas_aerobinis":806,"aukstas_min":468,"aukstas_max":869,"anaerobinis":516,"ana_min":133,"ana_max":400,"balansas":"ABOVE_TARGETS"},"apkrova":{"ukas":821,"letinis":530,"tunelis_min":424,"tunelis_max":795,"acwr":1.5,"acwr_bukle":"HIGH","busena":"PRODUCTIVE_6"},"rekordai":{"Bench Press":{"sunkiausia":"110 × 4","data":"2026-02-02"},"Back Squat":{"sunkiausia":"130 × 2","data":"2026-11-09"},"Front Squat":{"sunkiausia":"110 × 4","data":"2026-09-22"},"Overhead Squat":{"sunkiausia":"80 × 4","data":"2026-11-11"},"Strict Press":{"sunkiausia":"75 × 2","data":"2026-10-19"},"Pullover":{"sunkiausia":"25 × 14","data":"2026-07-24"},"DB Row":{"sunkiausia":"60 × 12","data":"2026-07-22"},"Deadlift":{"sunkiausia":"200 × 1","data":"2026-11-11"},"Push Press":{"sunkiausia":"100 × 1","data":"2026-11-09"},"Push Jerk":{"sunkiausia":"80 × 3","data":"2026-11-15"},"Clean & Jerk":{"sunkiausia":"90 × 3","data":"2026-08-06"},"Romanian Deadlift":{"sunkiausia":"120 × 8","data":"2026-10-12"},"Split Jerk":{"sunkiausia":"110 × 1","data":"2026-11-09"}},"apzvalga":[{"tipas":"indoor_cardio","data":"2026-12-28 09:16","min":53,"hr":149,"hr_max":229,"kcal":727,"zona":"Z3","load":259,"te_aer":3.9,"te_ana":3.3,"te_lab":"Laktato slenkstis","zonos":[{"z":1,"s":335},{"z":2,"s":407},{"z":3,"s":1054},{"z":4,"s":1043},{"z":5,"s":267}]},{"tipas":"indoor_cardio","data":"2026-12-28 09:05","min":6,"hr":122,"hr_max":143,"kcal":69,"zona":"Z1","load":14,"te_aer":0.7,"te_ana":0.3,"te_lab":"Atsigavimas","zonos":[{"z":1,"s":111},{"z":2,"s":216},{"z":3,"s":17}]},{"tipas":"indoor_cardio","data":"2026-12-27 14:29","min":44,"hr":143,"hr_max":184,"kcal":476,"zona":"Z3","load":105,"te_aer":2.8,"te_ana":2.3,"te_lab":"Tempas","zonos":[{"z":1,"s":155},{"z":2,"s":530},{"z":3,"s":1398},{"z":4,"s":408},{"z":5,"s":86}]},{"tipas":"strength_training","data":"2026-12-27 12:54","min":95,"hr":116,"hr_max":160,"kcal":716,"zona":"Z1","load":63,"te_aer":2.3,"te_ana":2.0,"te_lab":"Anaerobinis pajėgumas","zonos":[{"z":1,"s":1809},{"z":2,"s":1080},{"z":3,"s":1009}],"judesiai":[{"nm":"AROUND_THE_WORLD","serijos":4,"tonazas":1500,"darbinis":20.0,"darb_serijos":"3 × 20 / 20 / 20","apsilimas":"15×20"},{"nm":"DUMBBELL_SHRUG","serijos":4,"tonazas":2160,"darbinis":45.0,"darb_serijos":"4 × 12 / 12 / 12 / 12"},{"nm":"DUMBBELL_FRONT_SQUAT","serijos":4,"tonazas":1425,"darbinis":27.5,"darb_serijos":"1 × 15","apsilimas":"20×15 / 22.5×15 / 25×15"},{"nm":"SINGLE_ARM_DUMBBELL_SNATCH","serijos":4,"tonazas":1140,"darbinis":27.5,"darb_serijos":"1 × 12","apsilimas":"20×12 / 22.5×12 / 25×12"},{"nm":"Nepažymėta","serijos":9,"tonazas":3600,"darbinis":80.0,"darb_serijos":"3 × 6 / 6 / 6","apsilimas":"50×6 / 50×6 / 60×6 / 60×6 / 70×6 / 70×6","e1rm":96,"vs_geriausias":41},{"nm":"Front Squat","serijos":6,"tonazas":1800,"darbinis":100.0,"darb_serijos":"2 × 4 / 4","apsilimas":"50×4 / 60×4 / 70×4 / 80×4","e1rm":113,"vs_geriausias":79},{"nm":"Back Squat","serijos":6,"tonazas":2700,"darbinis":100.0,"darb_serijos":"1 × 6","apsilimas":"50×6 / 60×6 / 70×6 / 80×6 / 90×6","e1rm":120,"vs_geriausias":79},{"nm":"Push Press","serijos":5,"tonazas":1230,"darbinis":70.0,"darb_serijos":"1 × 4","apsilimas":"20×10 / 40×5 / 50×5 / 60×5","e1rm":79,"vs_geriausias":73}],"tonazas":15555,"seriju":42}],"veiklos":[{"id":25528259951,"d":"2026-12-28 09:16","tipas":"indoor_cardio","min":53,"km":0.0,"hr":149.0,"hr_max":229.0,"kcal":727.0},{"id":25528259728,"d":"2026-12-28 09:05","tipas":"indoor_cardio","min":6,"km":0.0,"hr":122.0,"hr_max":143.0,"kcal":69.0},{"id":25517834392,"d":"2026-12-27 14:29","tipas":"indoor_cardio","min":44,"km":0.0,"hr":143.0,"hr_max":184.0,"kcal":476.0},{"id":25517834173,"d":"2026-12-27 12:54","tipas":"strength_training","min":95,"km":0.0,"hr":116.0,"hr_max":160.0,"kcal":716.0},{"id":25490703139,"d":"2026-12-24 15:06","tipas":"strength_training","min":102,"km":0.0,"hr":110.0,"hr_max":159.0,"kcal":702.0},{"id":25480567748,"d":"2026-12-23 15:55","tipas":"indoor_cardio","min":11,"km":0.0,"hr":116.0,"hr_max":135.0,"kcal":110.0},{"id":25480478285,"d":"2026-12-23 14:58","tipas":"strength_training","min":55,"km":0.0,"hr":110.0,"hr_max":149.0,"kcal":394.0},{"id":25480175828,"d":"2026-12-23 14:18","tipas":"indoor_cardio","min":39,"km":0.0,"hr":135.0,"hr_max":164.0,"kcal":427.0}]};
+window.DATA={"atnaujinta":"2026-12-29","dienos":[{"d":"2026-12-16","rhr":52,"hrv":42,"miegas":19020,"miego_balas":61,"stresas":37,"bb":5,"bb_max":30},{"d":"2026-12-17","rhr":49,"hrv":52,"miegas":25080,"miego_balas":78,"stresas":29,"bb":13,"bb_max":64},{"d":"2026-12-18","rhr":49,"hrv":59,"miegas":17400,"miego_balas":60,"stresas":31,"bb":21,"bb_max":88},{"d":"2026-12-19","rhr":51,"hrv":49,"miegas":19860,"miego_balas":68,"stresas":32,"bb":12,"bb_max":66},{"d":"2026-12-20","rhr":47,"hrv":41,"miegas":12900,"miego_balas":43,"stresas":29,"bb":12,"bb_max":42},{"d":"2026-12-21","rhr":46,"hrv":60,"miegas":33180,"miego_balas":90,"stresas":31,"bb":15,"bb_max":98},{"d":"2026-12-22","rhr":47,"hrv":49,"miegas":22020,"miego_balas":72,"stresas":39,"bb":5,"bb_max":67},{"d":"2026-12-23","rhr":48,"hrv":50,"miegas":27180,"miego_balas":79,"stresas":37,"bb":5,"bb_max":60},{"d":"2026-12-24","rhr":48,"hrv":61,"miegas":28380,"miego_balas":81,"stresas":30,"bb":13,"bb_max":85},{"d":"2026-12-25","rhr":49,"hrv":54,"miegas":19500,"miego_balas":69,"stresas":31,"bb":11,"bb_max":73},{"d":"2026-12-26","rhr":48,"hrv":62,"miegas":21420,"miego_balas":71,"stresas":31,"bb":12,"bb_max":68},{"d":"2026-12-27","rhr":44,"hrv":65,"miegas":28440,"miego_balas":82,"stresas":28,"bb":16,"bb_max":98},{"d":"2026-12-28","rhr":46,"hrv":51,"miegas":25200,"miego_balas":75,"stresas":29,"bb":16,"bb_max":83},{"d":"2026-12-29","rhr":45,"hrv":53,"miegas":24960,"miego_balas":82,"stresas":23,"bb":41,"bb_max":97}],"svoris":[{"d":"2026-11-19","kg":90.7,"rieb":25.1,"raum":35.6},{"d":"2026-11-18","kg":90.8,"rieb":25.1,"raum":35.6},{"d":"2026-11-17","kg":88.7,"rieb":24.7,"raum":35.1},{"d":"2026-11-16","kg":88.9,"rieb":24.8,"raum":35.1},{"d":"2026-11-12","kg":89.0,"rieb":25.2,"raum":35.1},{"d":"2026-11-09","kg":89.4,"rieb":25.0,"raum":35.3},{"d":"2026-10-30","kg":90.2,"rieb":24.9,"raum":35.5},{"d":"2026-10-27","kg":90.2,"rieb":24.9,"raum":35.4},{"d":"2026-10-23","kg":91.0,"rieb":25.6,"raum":35.6},{"d":"2026-10-22","kg":90.9,"rieb":25.2,"raum":35.6}],"vo2":48.2,"kruvis":{"zemas_aerobinis":739,"zemas_min":265,"zemas_max":666,"aukstas_aerobinis":1015,"aukstas_min":468,"aukstas_max":869,"anaerobinis":517,"ana_min":133,"ana_max":400,"balansas":"ABOVE_TARGETS"},"apkrova":{"ukas":1037,"letinis":587,"tunelis_min":470,"tunelis_max":880,"acwr":1.7,"acwr_bukle":"HIGH","busena":"PRODUCTIVE_6"},"rekordai":{"Bench Press":{"sunkiausia":"110 × 4","data":"2026-02-02"},"Back Squat":{"sunkiausia":"130 × 2","data":"2026-11-09"},"Front Squat":{"sunkiausia":"110 × 4","data":"2026-09-22"},"Overhead Squat":{"sunkiausia":"80 × 4","data":"2026-11-11"},"Strict Press":{"sunkiausia":"75 × 2","data":"2026-10-19"},"Pullover":{"sunkiausia":"25 × 14","data":"2026-07-24"},"DB Row":{"sunkiausia":"60 × 12","data":"2026-07-22"},"Deadlift":{"sunkiausia":"200 × 1","data":"2026-11-11"},"Push Press":{"sunkiausia":"100 × 1","data":"2026-11-09"},"Push Jerk":{"sunkiausia":"80 × 3","data":"2026-11-15"},"Clean & Jerk":{"sunkiausia":"90 × 3","data":"2026-08-06"},"Romanian Deadlift":{"sunkiausia":"120 × 8","data":"2026-10-12"},"Split Jerk":{"sunkiausia":"110 × 1","data":"2026-11-09"}},"apzvalga":[{"tipas":"indoor_cardio","data":"2026-12-29 10:16","min":5,"hr":121,"hr_max":130,"kcal":51,"zona":"Z1","load":6,"te_aer":0.4,"te_lab":"Unknown","zonos":[{"z":1,"s":163},{"z":2,"s":129}]},{"tipas":"indoor_cardio","data":"2026-12-29 09:42","min":30,"hr":159,"hr_max":175,"kcal":456,"zona":"Z4","load":153,"te_aer":3.6,"te_ana":1.7,"te_lab":"Laktato slenkstis","zonos":[{"z":1,"s":17},{"z":2,"s":98},{"z":3,"s":461},{"z":4,"s":1104},{"z":5,"s":102}]},{"tipas":"indoor_cardio","data":"2026-12-29 09:17","min":25,"hr":148,"hr_max":174,"kcal":346,"zona":"Z3","load":97,"te_aer":3.0,"te_ana":1.7,"te_lab":"Tempas","zonos":[{"z":1,"s":64},{"z":2,"s":306},{"z":3,"s":739},{"z":4,"s":385},{"z":5,"s":16}]},{"tipas":"indoor_cardio","data":"2026-12-29 09:04","min":11,"hr":118,"hr_max":145,"kcal":107,"zona":"Z1","load":15,"te_aer":1.2,"te_lab":"Atsigavimas","zonos":[{"z":1,"s":203},{"z":2,"s":112},{"z":3,"s":173}]}],"veiklos":[{"id":25539489412,"d":"2026-12-29 10:16","tipas":"indoor_cardio","min":5,"km":0.0,"hr":121.0,"hr_max":130.0,"kcal":51.0},{"id":25539488802,"d":"2026-12-29 09:42","tipas":"indoor_cardio","min":30,"km":0.0,"hr":159.0,"hr_max":175.0,"kcal":456.0},{"id":25539488438,"d":"2026-12-29 09:17","tipas":"indoor_cardio","min":25,"km":0.0,"hr":148.0,"hr_max":174.0,"kcal":346.0},{"id":25539488139,"d":"2026-12-29 09:04","tipas":"indoor_cardio","min":11,"km":0.0,"hr":118.0,"hr_max":145.0,"kcal":107.0},{"id":25528259951,"d":"2026-12-28 09:16","tipas":"indoor_cardio","min":53,"km":0.0,"hr":149.0,"hr_max":229.0,"kcal":727.0},{"id":25528259728,"d":"2026-12-28 09:05","tipas":"indoor_cardio","min":6,"km":0.0,"hr":122.0,"hr_max":143.0,"kcal":69.0},{"id":25517834392,"d":"2026-12-27 14:29","tipas":"indoor_cardio","min":44,"km":0.0,"hr":143.0,"hr_max":184.0,"kcal":476.0},{"id":25517834173,"d":"2026-12-27 12:54","tipas":"strength_training","min":95,"km":0.0,"hr":116.0,"hr_max":160.0,"kcal":716.0}]};
 const WK_START="2026-12-28";
 let DATA=null;
 const C=["var(--c1)","var(--c2)","var(--c3)","var(--c4)","var(--c5)"];
@@ -610,16 +614,25 @@ const PLAN=[
         {t:"<b>arnoldas.space/sport/zurnalas.html</b> · kiekviena atsiųsta treniruotė guli ten su laikrodžio skaičiais ir žyma, iš kur imtas pulsas",p:1}]}],
    n:"Pirma sesija žurnale. Lentos nuotrauka pridėta, blokai suporuoti su ratais. Kitą kartą su diržu skaičiai bus palyginami."},
 
-  {d:"An",dt:"12-29",wd:"Antradienis",k:"extra",t:"Tavo treniruotė",tg:"Laukia",
-   s:"programos nėra · įrašau, ką atsiųsi",
-   b:[{h:"Šią savaitę treniruoji pats",i:[
-        {t:"<b>Nieko neskiriu.</b> Darai, ką nori, o po treniruotės atsiunti, ką padarei",p:1},
-        {t:"Skaičius pasiimu iš laikrodžio pats: trukmė, pulsas, krūvis, ratai. Įrašau į <b>žurnalą</b>",p:1},
-        {t:"⚠ <b>Užsidėk krūtinės diržą</b>, jei turi. Be jo pulsas tinka tendencijai, bet sesijų tarpusavyje palyginti negalima",p:1}]},
-      {h:"Ką stebiu be tavęs",i:[
-        {t:"Miegas, HRV, pulsas ramybėje, krūvis ir ACWR. Jei kas nors iškris iš ruožo, pasakysiu <b>tą pačią dieną</b>",p:1}]}],
-   n:"Pirma savaitė be programos. Mano darbas: fiksuoti ir stebėti."},
-
+  {d:"An",dt:"12-29",wd:"Antradienis",k:"past",t:"Haiku · Functional Strength & Chipper",tg:"Haiku",
+   s:"Siargao · 71 min · krūvis 271 · 960 kcal",
+   b:[{h:"Jėga, trys ratai",i:[
+        {pre:"            trukmė  pulsas   po jo poilsis\nRatas 1       4:26     150        2:54\nRatas 2       4:36     157        2:54\nRatas 3       4:13     161        3:19"},
+        {t:"<b>Trečias ratas buvo greičiausias ir aukščiausio pulso iš karto.</b> 4:13 prie 161, kai pirmas buvo 4:26 prie 150. Tai reiškia, kad tempą pridėjai sąmoningai, o ne kad pavargai",p:1},
+        {t:"Ratas: 30 m [[OH Alt Lunges|išpuoliai su svoriu virš galvos]] KB 16 kg · 12 [[H/R Push Up|atsispaudimai]] · 12 [[KB Deadlift|tiesimas]] 2 × 24 kg · 12 [[Plate G2OH|blynas nuo žemės virš galvos]] 25 kg · 20 [[Alt Lunges|išpuoliai]] · 30 m [[Broad Jump Squat|šuolis į tolį su pritūpimu]]",p:1},
+        {t:"<b>Tonažas:</b> tiesimas 3 × 12 × 48 kg yra 1 728 kg, blynas 3 × 12 × 25 kg yra 900 kg. Plius 90 m išpuolių su 16 kg virš galvos",p:1}]},
+      {h:"Chipper, du ratai",i:[
+        {pre:"            trukmė  pulsas   po jo poilsis\nRatas 1      11:13     161        3:00\nRatas 2      12:15     166         —"},
+        {t:"⚠ <b>Ratai nepalyginami tiesiogiai.</b> Pirmame darei 45 m burpee broad jump, antrame 45 wall balls. Minutė skirtumo yra pratimo, ne nuovargio kaina",p:1},
+        {t:"<b>Pulsas vis tiek kilo 161 → 166</b>, o poilsis prieš antrą ratą buvo 3:00. Tai antra diena iš eilės, kai pulsas kyla per vienodą darbą",p:1},
+        {t:"Ratas: 500 m [[Ski|skiergas]] · 500 m [[Row|irklavimas]] · 60 m [[Sandbag Lunges|išpuoliai su maišu]] 30 kg · 45 m burpee broad jump arba 45 [[Wall Balls|sienos kamuoliai]] 8 kg · 100 m [[Farmers Carry|nešimas]] 2 × 28 kg",p:1}]},
+      {h:"Trys dalykai, kuriuos tai pakeitė",i:[
+        {t:"<b>Wall balls: 45 iš eilės, ir dar 8 kg.</b> HYROX standartas yra 6 kg, tad tai sunkiau už varžybinį. Vakar šis rodiklis buvo 20, šiandien 45. Tikslas 100 nebėra tolimas",p:1},
+        {t:"<b>Pirmas 500 m irklavimas istorijoje.</b> Iki šiandien Garmin neturėjo nė vieno irklavimo įrašo, tad viena iš keturių neišmatuotų HYROX stočių pajudėjo",p:1},
+        {t:"⚠ <b>Maksimumas 175, ir šįkart jis tikras.</b> Vakar laikrodis rodė 229, tai buvo jutiklio klaida. Šiandien signalas švarus, o 175 yra 99 % nuo laboratorinio 177",p:1}]},
+      {h:"Nauja: foto ir balsas iš telefono",i:[
+        {t:"Viršuje atsirado <b>„Įkelti foto“</b>, o prie „Kaip jautėsi“ <b>„Įrašyti balsu“</b>. Nufotografuoji lentą, pasakai dvi minutes, kaip sekėsi, ir viskas atkeliauja pas mane",p:1}]}],
+   n:"Pulsas nuo riešo. Keturios laikrodžio veiklos sulietos į vieną įrašą: apšilimas, jėga, chipper, atvėsimas."},
   {d:"Tr",dt:"12-30",wd:"Trečiadienis",k:"extra",t:"Tavo treniruotė",tg:"Laukia",
    s:"programos nėra · įrašau, ką atsiųsi",
    b:[{h:"Šią savaitę treniruoji pats",i:[
@@ -687,10 +700,10 @@ const GOALS=[
  {nm:"Dviratis staklėse",unit:"min/sav.",max:140,c:"var(--c3)",cur:0,cur_l:"Garmin: nė vienos",
   tgt:60,tgt_l:"1 × 60 min",hist:null,hist_l:null,
   why:"Ketvirta kryptis, kurios Garmin istorijoje nėra nė karto. Pigiausias būdas pridėti aerobinio darbo be smūgio į blauzdas ir Achilą, ypač kai bėgimo kilometrai auga.",st:["q","nepradėta"]},
- {nm:"HYROX stotys · išmatuota",unit:"iš 8",max:8,c:"var(--c5)",cur:1,cur_l:"tik SkiErg, ir tas perskaičiuotas",
+ {nm:"HYROX stotys · išmatuota",unit:"iš 8",max:8,c:"var(--c5)",cur:3,cur_l:"SkiErg, irklavimas, wall balls",
   tgt:8,tgt_l:"visos aštuonios",hist:null,hist_l:null,
-  why:"Šios savaitės akcentas, nes Haiku klasės eina HYROX formatu. Kol stotys neišmatuotos varžybiniu svoriu, finišo laiko prognozės nėra. Didžiausia nežinomybė: 100 wall balls iš eilės, kol kas daryta 20.",st:["q","šios savaitės darbas"]},
- {nm:"Savaitės krūvis",unit:"vnt.",max:900,c:"var(--c4)",cur:273,cur_l:"12-28 · viena sesija",
+  why:"12-29 pajudėjo dvi: pirmas 500 m irklavimas Garmin istorijoje ir 45 wall balls 8 kg. Lieka rogės varžybiniu svoriu, burpee broad jump 80 m, farmers 2 × 24 kg laikui ir sandbag lunges 20 kg.",st:["q","šios savaitės darbas"]},
+ {nm:"Savaitės krūvis",unit:"vnt.",max:900,c:"var(--c4)",cur:530,cur_l:"12-28 ir 12-29 · dvi sesijos",
   tgt:650,tgt_l:"lėtinis lygis",hist:689,hist_l:"praeita savaitė · 689",
   why:"Gruodį laikosi 350 iki 700. Tai sveikas ruožas: ACWR nenukrenta ir neperšoka. Krūvio didinti nereikia, reikia perstumti jo dalį iš salės į bėgimą ir stakles.",st:["ok","ruože"]}
 ];
@@ -739,6 +752,40 @@ const TIPAI={strength_training:["Jėga","var(--c1)"],indoor_cardio:["Salė / met
     });
   });
 })();
+
+/* ---------- įkėlimai: lentos nuotrauka ir balso žinutė ----------
+   Arnoldo prašymas 2026-12-29: telefone po WOD'o nufotografuoti lentą ir trumpai
+   papasakoti balsu, kaip sekėsi. Failas keliauja į serverį, o skaitymą ir
+   transkripciją daro kompiuteris (tools/sportas_ikelimai.py), kad Gemini raktas
+   liktų Mac'e, ne viešame hostinge. */
+function upExt(f){
+  const v=(f.name||"").toLowerCase().match(/\.([a-z0-9]{2,5})$/);
+  if(v)return v[1];
+  const t=(f.type||"").toLowerCase();
+  if(t.includes("jpeg"))return "jpg";
+  if(t.includes("png"))return "png";
+  if(t.includes("heic"))return "heic";
+  if(t.includes("webm"))return "webm";
+  if(t.includes("mp4")||t.includes("m4a"))return "m4a";
+  if(t.includes("mpeg"))return "mp3";
+  if(t.includes("wav"))return "wav";
+  return "";
+}
+async function upSiusk(rusis,blob,ext,diena,msgEl){
+  if(!API){if(msgEl)msgEl.textContent="Įkelti galima tik per www.arnoldas.space";return false;}
+  const mb=(blob.size/1048576).toFixed(1);
+  if(msgEl)msgEl.textContent="siunčiu "+mb+" MB…";
+  try{
+    const r=await fetch(API.url+"?ikelk="+rusis+"&ext="+encodeURIComponent(ext)+
+      "&diena="+encodeURIComponent(diena),
+      {method:"POST",headers:{"X-Raktas":API.raktas,"Content-Type":"application/octet-stream"},
+       body:blob});
+    const j=await r.json().catch(()=>({}));
+    if(!r.ok){if(msgEl)msgEl.textContent="nepavyko: "+(j.klaida||r.status);return false;}
+    if(msgEl)msgEl.innerHTML='<span class="saved">įkelta ('+mb+' MB) · perskaitysiu ir įrašysiu į žurnalą</span>';
+    return true;
+  }catch(e){if(msgEl)msgEl.textContent="nepavyko: "+e.message;return false;}
+}
 
 /* ---------- saugykla: GitHub privatus repo arba claude.ai db ---------- */
 const GH={owner:"arnoldasmob",repo:"variklis-duomenys",branch:"main"};
@@ -1063,9 +1110,13 @@ let WEEK=null;
         t:"Recovery (pakeista)",tg:"Recovery",s:"pakeista vietoje: "+p.t});
     let h='<div class="row"><div><h3>'+p.wd+' '+p.dt+' · '+p.t+'</h3>'+
       '<p class="eyebrow" style="margin:5px 0 0">'+p.s+'</p></div>';
+    h+='<div class="upbar">';
     if(p.k!=="past")h+='<button class="btn" id="mark" aria-pressed="'+(done[sel]?"true":"false")+'">'+
       (done[sel]?"padaryta":"pažymėti")+'</button>';
-    h+='</div>';
+    h+='<label class="btn" for="upfoto">Įkelti foto</label>'+
+       '<input type="file" id="upfoto" accept="image/*" capture="environment" hidden>'+
+       '</div></div>';
+    h+='<p class="upmsg" id="upmsg"></p>';
     if(typeof RECO!=="undefined"&&RECO&&sel===todayIdx&&!poilsis[sel]&&p.k!=="recovery"&&p.k!=="past"){
       h+='<div class="banner" style="margin:14px 0 0"><b>Kūnas prašo atsigavimo.</b> '+
         RECO.join("; ")+'. Siūlau šiandienos sesiją pakeisti į recovery — kvėpavimas, '+
@@ -1153,6 +1204,12 @@ let WEEK=null;
         '<textarea id="ex" style="min-height:60px" placeholder="Pvz. 4 × 20 s Hanging L-Sit vietoje planko, plius 10 min sauna.">'+
         esc(extra[sel]??"")+'</textarea></div>'+
         '<div class="cmt"><label for="nt">Kaip jautėsi · ką pakeitei · kas skaudėjo</label>'+
+        '<div class="upbar" style="margin:0 0 8px">'+
+        '<button type="button" class="btn" id="recbtn">Įrašyti balsu</button>'+
+        '<label class="btn" for="upgarsas">Įkelti garso failą</label>'+
+        '<input type="file" id="upgarsas" accept="audio/*" hidden>'+
+        '<span class="upmsg" id="recmsg"></span></div>'+
+        ''+
         '<textarea id="nt" placeholder="Pvz. pulsas laikėsi 142, kojos sunkios po 3 serijos, riešai priminė apie save.">'+
         esc(notes[sel]??"")+'</textarea></div>'+
         '<div class="savebar"><button class="savebtn" id="save">Išsaugoti sesiją</button>'+
@@ -1168,6 +1225,54 @@ let WEEK=null;
     if(ur)ur.addEventListener("click",()=>{poilsis[sel]=false;touch();save(false);chips();session();});
     const mk2=$("mark");
     if(mk2)mk2.addEventListener("click",()=>{done[sel]=!done[sel];touch();chips();session();});
+
+    /* --- lentos nuotrauka --- */
+    const uf=$("upfoto"), um=$("upmsg");
+    if(uf)uf.addEventListener("change",async()=>{
+      const f=uf.files&&uf.files[0]; if(!f)return;
+      const ok=await upSiusk("foto",f,upExt(f),METAI+"-"+p.dt,um);
+      if(ok&&p.k!=="past"&&!done[sel]){done[sel]=true;touch();chips();}
+      uf.value="";
+    });
+
+    /* --- balso žinutė: įrašom naršyklėje, o jei MediaRecorder neveikia,
+           lieka paprastas failo pasirinkimas (iOS pasiūlo Diktofoną) --- */
+    const ug=$("upgarsas"), rb=$("recbtn"), rm=$("recmsg");
+    if(ug)ug.addEventListener("change",async()=>{
+      const f=ug.files&&ug.files[0]; if(!f)return;
+      await upSiusk("garsas",f,upExt(f),METAI+"-"+p.dt,rm);
+      ug.value="";
+    });
+    if(rb){
+      if(!(navigator.mediaDevices&&window.MediaRecorder)){
+        rb.disabled=true; rb.title="Ši naršyklė neįrašo. Naudok „Įkelti garso failą“.";
+      } else {
+        let mr=null, gab=[], t0=0, tmr=null;
+        rb.addEventListener("click",async()=>{
+          if(mr&&mr.state==="recording"){mr.stop();return;}
+          try{
+            const srautas=await navigator.mediaDevices.getUserMedia({audio:true});
+            const tipas=MediaRecorder.isTypeSupported("audio/mp4")?"audio/mp4":"audio/webm";
+            mr=new MediaRecorder(srautas,{mimeType:tipas}); gab=[];
+            mr.ondataavailable=e=>{if(e.data&&e.data.size)gab.push(e.data);};
+            mr.onstop=async()=>{
+              clearInterval(tmr);
+              srautas.getTracks().forEach(t=>t.stop());
+              rb.textContent="Įrašyti balsu"; rb.classList.remove("recon");
+              const blob=new Blob(gab,{type:tipas});
+              await upSiusk("garsas",blob,tipas.includes("mp4")?"m4a":"webm",METAI+"-"+p.dt,rm);
+              mr=null;
+            };
+            mr.start(); t0=Date.now(); rb.classList.add("recon");
+            tmr=setInterval(()=>{
+              const sek=Math.floor((Date.now()-t0)/1000);
+              rb.textContent="Stabdyti · "+Math.floor(sek/60)+":"+String(sek%60).padStart(2,"0");
+              if(sek>=180&&mr&&mr.state==="recording")mr.stop();   // 3 min riba
+            },250);
+          }catch(e){rm.textContent="mikrofono neleido: "+e.message;}
+        });
+      }
+    }
     sess.querySelectorAll("input[id^=w-]").forEach(inp=>
       inp.addEventListener("input",()=>{w[inp.id.slice(2)]=inp.value;touch();}));
     sess.querySelectorAll(".addset").forEach(btn=>btn.addEventListener("click",()=>{
@@ -1503,7 +1608,7 @@ function gate(msg){
 </script>
 
 <script>
-(function(){var e=document.createElement('div');e.id='build';e.style.cssText='text-align:center;padding:14px 0 26px;font:11px/1.4 system-ui,sans-serif;color:#77827C;letter-spacing:.04em';e.textContent='laida 2026-12-28 14:00';document.body.appendChild(e);})();
+(function(){var e=document.createElement('div');e.id='build';e.style.cssText='text-align:center;padding:14px 0 26px;font:11px/1.4 system-ui,sans-serif;color:#77827C;letter-spacing:.04em';e.textContent='laida 2026-12-29 15:31';document.body.appendChild(e);})();
 </script>
 </body>
 </html>
